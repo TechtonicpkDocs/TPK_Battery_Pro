@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/bg">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Phone Free"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@color/text" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="TECHTONICPK — Lock par baqi apps band"
+        android:textSize="14sp"
+        android:textColor="@color/muted" />
+
+    <TextView
+        android:id="@+id/status_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Shizuku: check ho raha hai"
+        android:textSize="15sp"
+        android:textColor="@color/text" />
+
+    <Button
+        android:id="@+id/shizuku_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Shizuku Check Karein" />
+
+    <Switch
+        android:id="@+id/auto_freeze_switch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Lock par auto-freeze ON"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/freeze_now_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Abhi Freeze Karo" />
+
+    <TextView
+        android:id="@+id/last_freeze_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="—"
+        android:textSize="14sp"
+        android:textColor="@color/muted" />
+
+    <TextView
+        android:id="@+id/allow_count_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Chalne ki ijazat: 0 / 2 apps"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/text" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sirf 2 apps ko chalne ki ijazat dein — baqi sab lock par band ho jayein gi. Clock kabhi band nahi hogi. WhatsApp band hone par messages nahi aayenge jab tak app kholain na."
+        android:textSize="13sp"
+        android:textColor="@color/muted" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/apps_recycler"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>
