@@ -4,7 +4,9 @@
 chalne ki ijazat. Clock kabhi band nahi hoti.
 
 - Package: `pk.techtonic.phonefree`
-- Version: v1.0.0 (versionCode 1) — debug build
+- Version: v1.0.1 (versionCode 2) — debug build
+  (v1.0.1 fix: Shizuku API 13.x mein `Shizuku.newProcess` private hai —
+  process service binder + `ShizukuRemoteProcess.CREATOR` se chalaya jata hai.)
 - minSdk 24 (Android 7.0), targetSdk 34
 - Build: GitHub Actions only (is repo mein kabhi local build nahi)
 
